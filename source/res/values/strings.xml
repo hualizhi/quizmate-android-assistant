@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">答题助手</string>
+    <string name="settings_title">模型与配置</string>
+    <string name="bank_title">题库与导出</string>
+    <string name="disclaimer_title">免责声明与作者</string>
+    <string name="accessibility_label">答题助手 · 读屏与作答</string>
+    <string name="accessibility_desc">读取当前屏幕上的文字与控件位置，把内容发送到你自行配置的第三方大模型接口，再把返回的参考答案提示显示在悬浮窗里；在你允许时可模拟点击、填写答案并把题目保存到本机题库。</string>
+</resources>

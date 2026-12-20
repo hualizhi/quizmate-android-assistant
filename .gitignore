@@ -1,0 +1,12 @@
+# local build output / IDE / signing material
+source/build/
+source/*.apk
+source/*.idsig
+build/
+.gradle/
+.idea/
+local.properties
+*.iml
+*.log
+.DS_Store
+Thumbs.db

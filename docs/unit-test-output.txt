@@ -1,0 +1,33 @@
+NextButtonMatcher
+  ok  上一题 is never selected
+  ok  disabled next button is skipped
+  ok  non-clickable question stem mentioning 下一题 is skipped
+  ok  context does not match next
+  ok  full-screen clickable container is rejected
+  ok  valid next controls are retained
+  ok  text+id clickable bottom-right exact match ranks first
+  ok  下一题 outranks 下一步
+  ok  visible 下一题 button outranks icon-only id fallback
+  ok  split-text clickable parent outranks 下一步
+  ok  gesture-only exact next label is a lower-priority fallback
+  ok  scores ordered as expected
+  ok  next with counter matches
+  ok  next_question matches
+  ok  previous text does not quick-match
+  ok  next resource id quick-matches
+WordExporter
+  ok  docx outputs are non-trivial
+  ok  including reasoning grows the document
+  ok  docx is a ZIP (PK header)
+  ok  filename pattern
+  ok  xml escaping
+  ok  illegal control chars removed
+RecordExtractor
+  ok  record extractor accepts only records that have an explicit answer
+  ok  single record fields are preserved from page JSON
+  ok  fill record answers join with ||
+  ok  opaque homework record keeps page answer verbatim
+  ok  empty records array is accepted
+  ok  malformed model output is rejected cleanly
+  ok  docx with imported homework record is generated
+ALL 29 CHECKS PASSED
